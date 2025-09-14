@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My E-Commerce Store</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      /* Background image with overlay */
+      background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(30, 41, 59, 0.7)),
+                  url('https://images.pexels.com/photos/5650023/pexels-photo-5650023.jpeg?auto=compress&cs=tinysrgb&w=1600') center/cover no-repeat;
+      color: #f1f5f9;
+    }
+
+    /* Transparent navbar */
+    header {
+      background: rgba(30, 41, 59, 0.6);  /* transparent */
+      backdrop-filter: blur(12px);
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    /* Logo */
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #38bdf8;
+      text-decoration: none;
+      letter-spacing: 1px;
+    }
+
+    /* Navbar links */
+    nav {
+      display: flex;
+      gap: 25px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #e2e8f0;
+      font-weight: 500;
+      font-size: 1rem;
+      position: relative;
+      transition: all 0.3s ease;
+    }
+
+    nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -5px;
+      width: 0%;
+      height: 2px;
+      background: #38bdf8;
+      transition: width 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    /* Transparent message box */
+    .welcome-box {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(10px);
+      padding: 30px 40px;
+      border-radius: 12px;
+      max-width: 700px;
+      text-align: center;
+      color: #cbd5e1;
+      box-shadow: 0 6px 25px rgba(0,0,0,0.25);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .welcome-box strong {
+      color: #38bdf8;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px 20px;
+      }
+
+      nav {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 10px;
+        gap: 15px;
+      }
+
+      nav a {
+        font-size: 1.1rem;
+        padding: 8px 0;
+      }
+
+      .welcome-box {
+        padding: 20px;
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">🛒 TrendBasket</a>
+    <nav>
+      <a href="index.jsp">Home</a>
+      <a href="products.jsp">Products</a>
+      <a href="cart.jsp">Cart</a>
+      <a href="myOrders.jsp">My Orders</a>
+      <a href="login.jsp">Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="welcome-box">
+      <p style="font-size:1.3rem; line-height:1.8;">
+        Welcome to <strong>TrendBasket</strong> — your trusted shopping destination.  
+        Start exploring our products, add items to your cart, and enjoy a smooth shopping experience!
+      </p>
+    </div>
+  </main>
+</body>
+</html>
